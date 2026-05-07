@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boyajula Rachel | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+/* BODY */
+html,body{
+  height:100%;
+}
+
+body{
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(to right,#eef2f3,#dfe9f3);
+}
+
+main{
+  flex:1;
+}
+
+/* HEADER */
+header{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#118dcb,#fc25b8);
+  color:white;
+  text-align:center;
+  animation:fadeIn 1.5s ease;
+}
+
+header img{
+  width:130px;
+  border-radius:50%;
+  margin-bottom:15px;
+  border:4px solid white;
+}
+
+header h1{
+  font-size:clamp(2.5rem,6vw,3.5rem);
+}
+
+header p{
+  margin-top:10px;
+  font-size:1.2rem;
+}
+
+/* SOCIAL LINKS */
+.social a{
+  color:white;
+  margin:0 10px;
+  font-weight:500;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.social a:hover{
+  color:#ffd700;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  background:white;
+  color:#2575fc;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+  background:#eee;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:#111;
+  padding:12px;
+  text-align:center;
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  margin:0 12px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+  color:#2575fc;
+}
+
+/* SECTION */
+section{
+  max-width:1000px;
+  margin:25px auto;
+  padding:25px;
+  background:white;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+  animation:fadeUp 1s ease;
+}
+
+h2{
+  text-align:center;
+  color:#2575fc;
+  margin-bottom:20px;
+}
+/* EDUCATION */
+.education-container{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.edu-box{
+  padding:15px;
+  background:#f9f9f9;
+  border-left:5px solid #2575fc;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.edu-box:hover{
+  transform:translateX(10px);
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.edu-box h3{
+  color:#2575fc;
+  margin-bottom:5px;
+}
+/* SKILLS */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  justify-content:center;
+}
+
+.skill-box{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:#f1f1f1;
+  padding:15px;
+  border-radius:10px;
+  width:100px;
+  transition:0.3s;
+}
+
+.skill-box img{
+  width:40px;
+  margin-bottom:8px;
+}
+
+.skill-box:hover{
+  transform:scale(1.15);
+  background:#2575fc;
+  color:white;
+}
+
+/* PROJECTS */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  padding:15px;
+  background:#f9f9f9;
+  border-radius:12px;
+  transition:0.4s;
+}
+
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* CONTACT */
+form input,form textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+form button{
+  width:100%;
+  border:none;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111;
+  color:white;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  header h1{
+    font-size:2rem;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<main>
+
+<header>
+
+  <h1>Boyajula Rachel</h1>
+  <p>Full Stack Web Developer</p>
+
+  <div class="social">
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+  </div>
+
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<nav>
+  <a href="#objective">Objective</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="objective">
+  <h2>Career Objective</h2>
+  <p>
+    To begin my career as a Full Stack Web Developer in a growth-oriented organization 
+    where I can apply my knowledge of web technologies and continuously enhance my 
+    technical and problem-solving skills.
+  </p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am Boyajula Rachel, a dedicated and enthusiastic Full Stack Developer trainee 
+    with a strong foundation in HTML, CSS, JavaScript, Python, and SQL.
+  </p>
+
+  <p style="margin-top:10px;">
+    I have a passion for building responsive and user-friendly web applications that 
+    solve real-world problems. I enjoy learning new technologies and continuously 
+    improving my coding and design skills.
+  </p>
+
+  <p style="margin-top:10px;">
+    I am a quick learner, a team player, and highly motivated to grow as a professional 
+    developer by working on challenging and meaningful projects.
+  </p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="education-container">
+
+    
+
+    <div class="edu-box">
+      <h3>Diploma</h3>
+      <p><strong>College:</strong> Arjun college of technology & sciences</p>
+      <p><strong>Year:</strong> 2022</p>
+      <p><strong>Percentage:</strong> 95%</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>SSC (10th)</h3>
+      <p><strong>School:</strong> zp high school pulumamidi</p>
+      <p><strong>Year:</strong> 2018-2019</p>
+      <p><strong>Percentage:</strong> 87%</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skills">
+    <div class="skill-box"><img src="https://cdn-icons-png.flaticon.com/512/732/732212.png"><span>HTML</span></div>
+    <div class="skill-box"><img src="https://cdn-icons-png.flaticon.com/512/732/732190.png"><span>CSS</span></div>
+    <div class="skill-box"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"><span>JS</span></div>
+    <div class="skill-box"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png"><span>Python</span></div>
+    <div class="skill-box"><img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"><span>SQL</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects">
+
+    <div class="card">
+
+      <h3>Paws Rescue & Rehabilitation</h3>
+      <p>
+        The Paws Rescue & Rehabilitation System is a web-based application developed to support animal rescue organizations in managing rescued animals efficiently. It allows administrators to record detailed information about each animal, including breed, age, and health condition, while also maintaining medical records such as vaccinations and treatments. The system provides a user-friendly interface where users can browse available animals and apply for adoption easily. An admin panel helps manage rescue entries and approve adoption requests in an organized manner. By digitizing the rescue and adoption process, the platform reduces manual paperwork and improves transparency between adopters and organizations. Overall, it helps ensure better care for rescued animals and increases the chances of successful adoptions.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button class="btn">Send Message</button>
+  </form>
+
+  <p style="text-align:center;margin-top:10px;">
+    Email: rachelboyajula7@gmail.com
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Boyajula Rachel | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
